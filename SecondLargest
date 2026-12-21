@@ -1,0 +1,19 @@
+public class SecondLargest{
+public static void main(String[]args){
+int numbers[]={12,45,30,60,50};
+int largest = numbers[0];
+int SecondLargest = Integer.MIN_VALUE;
+for(int i=0;i<numbers.length;i++){
+if(numbers[i]>largest)
+{
+SecondLargest = largest;
+largest = numbers[i];
+}
+ else if(numbers[i]>SecondLargest && numbers[i]!=largest){
+ SecondLargest=numbers[i];
+ }
+ }
+ System.out.println("Largest = " + largest);
+ System.out.println("SecondLargest = " + SecondLargest);
+  }
+}
